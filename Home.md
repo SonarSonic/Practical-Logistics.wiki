@@ -11,3 +11,29 @@ The mod also has support for Forge Multipart allowing you to create aestheticall
 ***
 
 **Important Info:** This mod **requires Sonar Core** to run. If you wish to use this mod alongside Calculator you must make sure you keep both updated at the same time otherwise crashes will occur! The mod is still in Alpha so expect bugs at this stage.
+
+***
+
+Some example setups
+![](http://imgur.com/RgcdSka.png)
+
+-Monitoring Blocks - Mana, Energy, Fluid, Furnace Progress, Inventory Monitoring, LP Stored.
+
+***
+
+![](http://imgur.com/epPhth1.png)
+
+-Monitoring Entities - Type, Hostility and current Health.
+
+***
+![](http://imgur.com/tTiGrAy.png)
+-Player Inventory - Displaying current items in a nearby players inventory.
+
+***
+![](http://imgur.com/vmWHKBD.png)
+-Fluid Storage, across dimensions.
+
+***
+![](http://imgur.com/kMTeVd1.png)
+-Positioning, Redstone Signaller used to stop the quarry when it reaches a certain xCoord.
+
