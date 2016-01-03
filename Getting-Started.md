@@ -14,7 +14,9 @@ Next you need to create a Forging Hammer which is used for creating Amethyst Dus
 The Forging Hammer is crafted with 4 Logs, 2 Sticks, 1 Wood Slab, 1 Stone.
 
 
-**Cables**
+**Data Cable**
+
+![](http://i.imgur.com/3v9tMpT.png)
 
 You will be needing a plentiful supply of cables. 
 
