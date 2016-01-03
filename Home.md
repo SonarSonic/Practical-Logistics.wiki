@@ -1,0 +1,13 @@
+![](http://imgur.com/El8Xl2e.png)
+
+
+***
+Practical Logistics gives you the ability to create automated systems via reading, displaying and acting upon data.
+It allows you to monitor inventories, energy, fluids, entities, machines, tanks, light, weather, direction, movement and much more. 
+You can then send Redstone Signals based upon data through dimensions, giving you absolute control. Data can also be displayed via Display Screens or Holographic Displays. 
+Practical Logistics also can provide data from growing list of mods including Thaumcraft, Blood Magic, Industrial Craft, Botania, Calculator and Thermal Expansion. 
+The mod also has support for Forge Multipart allowing you to create aesthetically pleasing setups.
+
+***
+
+**Important Info:** This mod **requires Sonar Core** to run. If you wish to use this mod alongside Calculator you must make sure you keep both updated at the same time otherwise crashes will occur! The mod is still in Alpha so expect bugs at this stage.
