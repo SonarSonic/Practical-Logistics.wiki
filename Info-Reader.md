@@ -1,0 +1,13 @@
+![](http://i.imgur.com/vmwNzxy.png)
+
+####Usage
+
+-The Info Reader lists all available pieces of data from the Node/Entity Node it is connected to.
+
+-You can then select a piece of data by Left Clicking, when connected to a Display Screen this selected data will be shown.
+
+-You can select a second piece of data by Right Clicking, if both pieces of Data are compatible numbers you will create a progress bar between the two numbers when a Display Screen is connected (e.g. Max Energy Stored and Energy Stored, Tank Capacity and Current Amount Stored, Furnace Cook Time and Current Cook Time). If the second piece of data is not compatible you can instead use it to switch between the two pieces of data when a redstone signal is provided to the Info Reader.
+
+
+-Inventory Node Displaying Data from a Player
+![](http://imgur.com/05KggAj.png)
