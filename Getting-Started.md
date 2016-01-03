@@ -18,8 +18,11 @@ The Forging Hammer is crafted with 4 Logs, 2 Sticks, 1 Wood Slab, 1 Stone.
 
 ![](http://i.imgur.com/3v9tMpT.png)
 
-You will be needing a plentiful supply of cables. 
+-You will be needing a plentiful supply of Data Cables as they are needed for connecting everything together.
+
+-Cables can only have one output at a time (e.g. one Node or one Entity Node) but they can connect to as many inputs as you wish.
+
+
+-16 cables can be crafted from 6 Stone Plates and 3 Amethyst Dust.
 
 ![](http://imgur.com/XX6kLDV.png)
-
-16 cables can be crafted from 6 Stone Plates and 3 Amethyst Dust.
