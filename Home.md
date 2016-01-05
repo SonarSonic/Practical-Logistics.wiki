@@ -5,7 +5,7 @@
 Practical Logistics gives you the ability to create automated systems via reading, displaying and acting upon data.
 It allows you to monitor inventories, energy, fluids, entities, machines, tanks, light, weather, direction, movement and much more. 
 You can then send Redstone Signals based upon data through dimensions, giving you absolute control. Data can also be displayed via Display Screens or Holographic Displays. 
-Practical Logistics also can provide data from a growing list of mods including Thaumcraft, Blood Magic, Industrial Craft, Botania, Calculator and Thermal Expansion. 
+Practical Logistics also can provide data from a growing list of mods including Thaumcraft, Applied Energistics 2, Blood Magic, Industrial Craft, Botania, Calculator and Thermal Expansion. 
 The mod also has support for Forge Multipart allowing you to create aesthetically pleasing setups.
 
 ***
