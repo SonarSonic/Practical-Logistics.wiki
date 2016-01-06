@@ -8,3 +8,7 @@
 - It has one input and 5 outputs. The input is used for the original data and the modified data will be sent on the other sides.
 
 - Once data has been modified if can't be used with the Redstone Signaller.
+
+- It can be crafted with 5 Sapphire Dust, 3 Data Cables and 1 Stone Plate
+
+![](http://i.imgur.com/Djwv7Bu.png)
