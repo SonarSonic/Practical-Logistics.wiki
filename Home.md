@@ -17,23 +17,23 @@ The mod also has support for Forge Multipart allowing you to create aestheticall
 Some example setups
 ![](http://imgur.com/RgcdSka.png)
 
--Monitoring Blocks - Mana, Energy, Fluid, Furnace Progress, Inventory Monitoring, LP Stored.
+- Monitoring Blocks - Mana, Energy, Fluid, Furnace Progress, Inventory Monitoring, LP Stored.
 
 ***
 
 ![](http://imgur.com/epPhth1.png)
 
--Monitoring Entities - Type, Hostility and current Health.
+- Monitoring Entities - Type, Hostility and current Health.
 
 ***
 ![](http://imgur.com/tTiGrAy.png)
--Player Inventory - Displaying current items in a nearby players inventory.
+- Player Inventory - Displaying current items in a nearby players inventory.
 
 ***
 ![](http://imgur.com/vmWHKBD.png)
--Fluid Storage, across dimensions.
+- Fluid Storage, across dimensions.
 
 ***
 ![](http://imgur.com/kMTeVd1.png)
--Positioning, Redstone Signaller used to stop the quarry when it reaches a certain xCoord.
+- Positioning, Redstone Signaller used to stop the quarry when it reaches a certain xCoord.
 
