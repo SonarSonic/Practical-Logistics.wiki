@@ -19,4 +19,5 @@
 -Thaumcraft Aspects - appear alongside their respective logo.
 
 -The Display Screen is crafted with, 1 Data Cable, 1 Stone Plate and 1 Sapphire dust in a shapeless recipe.
+
 ![](http://i.imgur.com/HRltPm4.png)
