@@ -18,6 +18,7 @@ Displaying
 - [Display Screen](https://github.com/SonarSonic/Practical-Logistics/wiki/Display-Screen)
 - [Holographic Display](https://github.com/SonarSonic/Practical-Logistics/wiki/Holographic-Display)
 - [Data Modifier](https://github.com/SonarSonic/Practical-Logistics/wiki/Data-Modifer)
+- [Info Creator](https://github.com/SonarSonic/Practical-Logistics/wiki/Info-Creator)
 
 Signallers
 - [Redstone Signaller](https://github.com/SonarSonic/Practical-Logistics/wiki/Redstone-Signaller)
