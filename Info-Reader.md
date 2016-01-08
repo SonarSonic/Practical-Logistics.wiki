@@ -13,3 +13,7 @@
 
 - Info Reader Displaying Data from a Player
 ![](http://imgur.com/05KggAj.png)
+
+- The Info Reader can be crafted using 4 Stone Plates, 2 Iron Ingots, 1 Data Cable, 1 Sapphire Dust and 1 Redstone
+
+![](http://i.imgur.com/0V170gI.png)
