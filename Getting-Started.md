@@ -9,9 +9,9 @@
 
 - Next you need to create a Forging Hammer which is used for creating Amethyst Dust from Amethysts and Stone Plates from Stone which are essential crafting ingredients for the entire mod. 
 
-![](http://imgur.com/boO12Sc.png)
-
 - The Forging Hammer is crafted with 4 Logs, 2 Sticks, 1 Wood Slab, 1 Stone.
+
+![](http://imgur.com/boO12Sc.png)
 
 
 **Data Cable**
