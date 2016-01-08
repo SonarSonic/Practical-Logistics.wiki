@@ -9,6 +9,6 @@
 
 - You can then select an item you wish to monitor. To do this you can either put an item in the top left slot of click on an item on the list of displayed ones to begin monitoring.
 
--The Inventory Reader can be crafted by placing a 1 Info Reader and 1 Chest in a crafting grid.
+- The Inventory Reader can be crafted by placing a 1 Info Reader and 1 Chest in a crafting grid.
 
 ![](http://i.imgur.com/PJvMGZX.png)
