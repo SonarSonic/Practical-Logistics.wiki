@@ -43,7 +43,7 @@ Again we are using a Furnace as the example.
 
 ![](http://i.imgur.com/GWXHeJO.png)
 
-And you done!
+And your done!
 
 ![](http://i.imgur.com/KyCxUSN.png)
 
