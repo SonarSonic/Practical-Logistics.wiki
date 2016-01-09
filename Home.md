@@ -12,7 +12,7 @@ The mod also has support for Forge Multipart allowing you to create aestheticall
 
 **Important Info:** This mod **requires Sonar Core** to run. If you wish to use this mod alongside Calculator you must make sure you keep both updated at the same time otherwise crashes will occur! The mod is still in Alpha so expect bugs at this stage.
 
-# [Downloads](http://minecraft.curseforge.com/projects/practical-logistics/files)
+### [Downloads](http://minecraft.curseforge.com/projects/practical-logistics/files)
 
 ***
 
