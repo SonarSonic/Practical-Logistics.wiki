@@ -29,3 +29,5 @@ Here is a detailing of everything left to do on the mod. When people suggest mod
 
 - Mekanism
 
+- Tinker's Construct
+
