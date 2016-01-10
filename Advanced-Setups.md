@@ -1,5 +1,5 @@
 ## Wireless Redstone
-Here is a basic setup for Wireless Redstone. It is possible to do one which reacts to signal strength but we are just checking the presence of a signal for this one.
+Here is a setup for Wireless Redstone. It is possible to do one which reacts to signal strength but we are just checking the presence of a signal for this one.
 
 **Step 1:** Place a Node on the block which the signal is to be detected from. Connect this to an Info Reader and then the Info Reader to a Data Emitter.
 
@@ -26,3 +26,15 @@ Here is a basic setup for Wireless Redstone. It is possible to do one which reac
 ![](http://i.imgur.com/mYijBqN.png)
 
 And your done!
+
+
+## Applied Energistics ME Storage
+Here is a setup for displaying Items stored in an ME system. You are not limited by channels, and can display data for networks in other dimensions as required.
+
+**Step 1:** For doing this efficiently I recommend the use of a Data Emitter and a Data Receiver as it is far neater and avoids unnecessary cabling. The Node should be placed on an ME Interface and then connected to the Data Emitter. Make sure your name the Emitter so you can find it again later e.g. "AE2 Network".
+
+![](http://i.imgur.com/w30Qm7e.png)
+
+**Step 2:** Place down an Data Receiver and connect to the Emitter you just created. You can then connect this to as many Inventory Readers as you wish and view you Items seamlessly.
+
+![](http://i.imgur.com/YeBz3eD.png)
