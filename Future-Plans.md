@@ -26,3 +26,5 @@ Create a final version of the API, so people may provide info for their own bloc
 
 - Gregtech
 
+- Mekanism
+
