@@ -2,6 +2,7 @@ Main
 - [Home](https://github.com/SonarSonic/Practical-Logistics/wiki)
 - [Getting Started](https://github.com/SonarSonic/Practical-Logistics/wiki/Getting-Started)
 - [Basic Setups](https://github.com/SonarSonic/Practical-Logistics/wiki/Basic-Setups)
+- [Advanced Setups](https://github.com/SonarSonic/Practical-Logistics/wiki/Advanced-Setups)
 
 Connectors
 - [Node](https://github.com/SonarSonic/Practical-Logistics/wiki/Node)
