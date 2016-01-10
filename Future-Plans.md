@@ -1,8 +1,9 @@
 Here is a detailing of everything left to do on the mod. When people suggest mods to me I will put them on the list.
 
-Create a final version of the API, so people may provide info for their own blocks.
 
 ###Future Additions:
+- Create a final version of the API, so people may provide info for their own blocks.
+
 - Gigantic Screens with customisable display options.
 
 - Logistic Signaller: More ways to interact with blocks other than just Redstone e.g. AE2 Autocrafting requests, Logistics Pipes requests etc.
