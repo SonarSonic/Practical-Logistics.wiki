@@ -17,6 +17,8 @@ Here is a detailing of everything left to do on the mod. When people suggest mod
 - Item Readers - Analysing a single item, stack size, enchants, item damage etc.
 
 ###Future Support:
+- Buildcraft
+
 - Logistics Pipes.
 
 - Project Red.
@@ -30,4 +32,6 @@ Here is a detailing of everything left to do on the mod. When people suggest mod
 - Mekanism
 
 - Tinker's Construct
+
+- RF Tools
 
