@@ -1,7 +1,7 @@
 Here is a detailing of everything left to do on the mod. When people suggest mods to me I will put them on the list.
 
 
-###Future Additions:
+###Things to add:
 - Create a final version of the API, so people may provide info for their own blocks.
 
 - Gigantic Screens with customisable display options. Potentially scroll bars and buttons.
@@ -33,7 +33,7 @@ Here is a detailing of everything left to do on the mod. When people suggest mod
 - Version for 1.8
 
 
-###Future Support:
+###Mods to support:
 - Buildcraft
 
 - Logistics Pipes.
