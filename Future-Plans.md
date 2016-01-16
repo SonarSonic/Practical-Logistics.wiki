@@ -1,4 +1,4 @@
-Here is a detailing of everything left to do on the mod. When people suggest mods to me I will put them on the list.
+Here is a detailing of everything left to do on the mod. When people suggest ideas/mods to me I will put them on this list.
 
 
 ###Things to add:
