@@ -52,3 +52,27 @@ Here is a detailing of everything left to do on the mod. When people suggest mod
 
 - RF Tools
 
+###Coding Tasks
+- Remove Update Data Methods.
+
+- Remove Waila Module, add multipart waila to SonarCore.
+
+- Simplify methods for getting FMP parts.
+
+- MineTweaker Support for Forging Hammer
+
+- API Support for Forging Hammer
+
+- Change registerInfoProvider method name
+
+- Use default Renderer for rendering in the base class 'Info'
+
+- Remove DataSignalTypes and replace with a system for registering types.
+
+- Add System for registering actions on blocks.
+
+- Lock access to Data Receiver and Data Emitter, give proper messages for invalid players.
+
+- Unlock everything else.
+
+- Simplify CableHelper methods, IDataReceiver statements are repeated twice
