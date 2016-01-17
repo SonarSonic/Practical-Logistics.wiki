@@ -53,9 +53,9 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - RF Tools
 
 ###Coding Tasks
-- Remove Update Data Methods.
+- Done: Remove Update Data Methods.
 
-- Remove Waila Module, add multipart waila to SonarCore.
+- Done: Remove Waila Module, add multipart waila to SonarCore.
 
 - Simplify methods for getting FMP parts.
 
@@ -71,8 +71,8 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 
 - Add System for registering actions on blocks.
 
-- Lock access to Data Receiver and Data Emitter, give proper messages for invalid players.
+- Done: Lock access to Data Receiver and Data Emitter, give proper messages for invalid players.
 
-- Unlock everything else.
+- Done: Unlock everything else.
 
-- Simplify CableHelper methods, IDataReceiver statements are repeated twice
+- Done: Simplify CableHelper methods, IDataReceiver statements are repeated twice
