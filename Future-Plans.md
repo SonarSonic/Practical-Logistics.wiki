@@ -24,7 +24,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 
 - Item Readers - Analysing a single item, stack size, enchants, item damage etc.
 
-- Fluid Readers - Support for Extra Cells also better way to show stored fluids in tanks.
+- **Done:** Fluid Readers - Support for Extra Cells also better way to show stored fluids in tanks.
 
 - Some kind of power usage potentially...
 
