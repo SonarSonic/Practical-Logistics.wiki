@@ -4,6 +4,7 @@ Main
 - [Basic Setups](https://github.com/SonarSonic/Practical-Logistics/wiki/Basic-Setups)
 - [Advanced Setups](https://github.com/SonarSonic/Practical-Logistics/wiki/Advanced-Setups)
 - [Future Plans](https://github.com/SonarSonic/Practical-Logistics/wiki/Future-Plans)
+[Integration](https://github.com/SonarSonic/Practical-Logistics/wiki/Integration)
 
 Connectors
 - [Node](https://github.com/SonarSonic/Practical-Logistics/wiki/Node)
