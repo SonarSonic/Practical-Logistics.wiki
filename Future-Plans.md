@@ -59,13 +59,13 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 
 - Simplify methods for getting FMP parts.
 
-- MineTweaker Support for Forging Hammer
+- **Done:** MineTweaker Support for Forging Hammer
 
-- API Support for Forging Hammer
+- **Done:** API Support for Forging Hammer
 
 - Change registerInfoProvider method name
 
-- Use default Renderer for rendering in the base class 'Info'
+- **Done:** Use default Renderer for rendering in the base class 'Info'
 
 - Remove DataSignalTypes and replace with a system for registering types.
 
