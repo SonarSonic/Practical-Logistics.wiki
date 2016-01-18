@@ -76,3 +76,5 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - **Done:** Unlock everything else.
 
 - **Done:** Simplify CableHelper methods, IDataReceiver statements are repeated twice
+
+- Fix StoredItemStack rendering
