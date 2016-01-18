@@ -13,6 +13,7 @@ Connectors
 Readers
 - [Info Reader](https://github.com/SonarSonic/Practical-Logistics/wiki/Info-Reader)
 - [Inventory Reader](https://github.com/SonarSonic/Practical-Logistics/wiki/Inventory-Reader)
+- [Fluid Reader](https://github.com/SonarSonic/Practical-Logistics/wiki/Fluid-Reader)
 
 Wireless
 - [Data Receiver](https://github.com/SonarSonic/Practical-Logistics/wiki/Data-Receiver)
