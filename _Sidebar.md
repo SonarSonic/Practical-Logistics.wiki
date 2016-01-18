@@ -20,6 +20,7 @@ Wireless
 
 Displaying
 - [Display Screen](https://github.com/SonarSonic/Practical-Logistics/wiki/Display-Screen)
+- [Large Display Screen](https://github.com/SonarSonic/Practical-Logistics/wiki/Large-Display-Screen)
 - [Holographic Display](https://github.com/SonarSonic/Practical-Logistics/wiki/Holographic-Display)
 - [Data Modifier](https://github.com/SonarSonic/Practical-Logistics/wiki/Data-Modifer)
 - [Info Creator](https://github.com/SonarSonic/Practical-Logistics/wiki/Info-Creator)
