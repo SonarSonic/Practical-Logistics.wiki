@@ -78,3 +78,6 @@ We are now going to create the same setup as above but display the data in anoth
 And now you can view you Furnace data wirelessly!
 
 ![](http://i.imgur.com/RFqB1nh.png)
+
+
+Now why not have a look at some more [Advanced Setups.](https://github.com/SonarSonic/Practical-Logistics/wiki/Advanced-Setups).
