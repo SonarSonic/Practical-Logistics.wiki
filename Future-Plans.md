@@ -78,7 +78,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 
 - **Done:** API Support for Forging Hammer
 
-- Change registerInfoProvider method name
+- **Done:** Change registerInfoProvider method name
 
 - **Done:** Use default Renderer for rendering in the base class 'Info'
 
@@ -92,4 +92,4 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 
 - **Done:** Simplify CableHelper methods, IDataReceiver statements are repeated twice
 
-- Fix StoredItemStack rendering
+- **Done:** Fix StoredItemStack rendering
