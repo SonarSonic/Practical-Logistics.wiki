@@ -37,6 +37,9 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 
 - Version for 1.8
 
+- Ability to recolour Display Screens
+
+- Projector - projecting info onto other blocks.
 
 ###Mods to support:
 - **Done:** Buildcraft
@@ -66,6 +69,10 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - Better Storage
 
 - Forestry
+
+- RotaryCraft
+
+- ReactorCraft
 
 ###Coding Tasks
 - **Done:** Remove Update Data Methods.
