@@ -41,6 +41,8 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 
 - Projector - projecting info onto other blocks.
 
+- Clock - stopwatch, countdown, for automating.
+
 ###Mods to support:
 - **Done:** Buildcraft
 
