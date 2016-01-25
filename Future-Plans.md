@@ -72,7 +72,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 
 - Forestry
 
-- RotaryCraft
+- **Done:** RotaryCraft
 
 - ReactorCraft
 
