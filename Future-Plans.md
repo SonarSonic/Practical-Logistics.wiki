@@ -24,7 +24,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 
 - Item Readers - Analysing a single item, special mod specific traits e.g. Calculator Circuits, Agricraft Crops, stack size, enchants, item damage etc.
 
-- Item routers - Maybe instead of the Reader but basically allows you to route items based on info about them. Allows you to create detailed filters then for each side select the filters you wish to apply, when broken filters will be saved. Sides will be colour coded based on if they have been configured or not. It handles them instantly as they are passed in.
+- **Done:** Item routers - Maybe instead of the Reader but basically allows you to route items based on info about them. Allows you to create detailed filters then for each side select the filters you wish to apply, when broken filters will be saved. Sides will be colour coded based on if they have been configured or not. It handles them instantly as they are passed in.
 
 - Fluid Routers - same as Item Router but for fluids.
 
