@@ -26,5 +26,5 @@ Displaying
 - [Data Modifier](https://github.com/SonarSonic/Practical-Logistics/wiki/Data-Modifer)
 - [Info Creator](https://github.com/SonarSonic/Practical-Logistics/wiki/Info-Creator)
 
-Signallers
+Misc
 - [Redstone Signaller](https://github.com/SonarSonic/Practical-Logistics/wiki/Redstone-Signaller)
