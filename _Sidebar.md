@@ -28,5 +28,6 @@ Displaying
 - [Info Creator](https://github.com/SonarSonic/Practical-Logistics/wiki/Info-Creator)
 
 Misc
+- [Item Router](https://github.com/SonarSonic/Practical-Logistics/wiki/Item-Router)
 - [Redstone Signaller](https://github.com/SonarSonic/Practical-Logistics/wiki/Redstone-Signaller)
 - [Clock](https://github.com/SonarSonic/Practical-Logistics/wiki/Clock)
