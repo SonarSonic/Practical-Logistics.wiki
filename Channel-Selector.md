@@ -8,4 +8,4 @@
 ###GUI
 ![](http://i.imgur.com/NLLFwva.png)
 
-* The GUI is fairly self explanatory, allowing you to view all the connected nodes and their location, which can then be used to choose the correct one to use as the data input.
+* The GUI is fairly self explanatory, allowing you to view all the connected inputs and their location, which can then be used to choose the correct one to use as the data input.
