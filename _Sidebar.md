@@ -7,6 +7,7 @@ Main
 - [Integration](https://github.com/SonarSonic/Practical-Logistics/wiki/Integration)
 
 Connectors
+- [Channelled Cable](https://github.com/SonarSonic/Practical-Logistics/wiki/Channelled-Cable)
 - [Node](https://github.com/SonarSonic/Practical-Logistics/wiki/Node)
 - [Entity Node](https://github.com/SonarSonic/Practical-Logistics/wiki/Entity-Node)
 
