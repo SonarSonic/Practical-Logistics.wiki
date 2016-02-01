@@ -29,3 +29,4 @@ Displaying
 
 Misc
 - [Redstone Signaller](https://github.com/SonarSonic/Practical-Logistics/wiki/Redstone-Signaller)
+- [Clock](https://github.com/SonarSonic/Practical-Logistics/wiki/Clock)
