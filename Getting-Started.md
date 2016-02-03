@@ -1,10 +1,11 @@
-**Sapphire**
+###Sapphire
 
 ![](http://imgur.com/K4Iy3xU.png =100x20)
 
 - Before you can get started with Practical Logistics your going to need to find some Sapphires which can be found in Sapphire Ore. Sapphire ore spawns at all levels in the Overworld and is relatively common. Project Red Sapphire will also work just fine and any other sapphire which uses the Ore Dictionary.
 
-**Forging Hammer**
+###Forging Hammer
+
 ![](http://imgur.com/lYDPky5.png)
 
 - Next you need to create a Forging Hammer which is used for creating Sapphire Dust from Sapphires and Stone Plates from Stone which are essential crafting ingredients for the entire mod. 
@@ -14,7 +15,7 @@
 ![](http://imgur.com/boO12Sc.png)
 
 
-**Data Cable**
+###Data Cable
 
 ![](http://i.imgur.com/3v9tMpT.png)
 
