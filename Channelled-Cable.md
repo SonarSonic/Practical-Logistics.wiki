@@ -2,13 +2,13 @@
 
 ###Usage
 
-* Channelled Cables can connect to multiple Nodes at once, when readers are then connected they will combine all the info they read. In the above example you can read the Fluid levels for all of the Tanks at once. 
+* Channelled Cables can have an unlimited number of channels, when readers are then connected they will combine all the channels and read them simultaneously unless otherwise configured. In the above example you can read the Fluid levels for all of the Tanks at once using the [Fluid Reader](https://github.com/SonarSonic/Practical-Logistics/wiki/Fluid-Reader)
 
-* Data Receivers can also be connected, any Nodes connected to the Data Emitters they are connected to will also be checked for info. 
+* [Data Receivers](https://github.com/SonarSonic/Practical-Logistics/wiki/Data-Receiver) can also be connected, any Channels connected to the Data Emitters at the other end will also be connected, although if a normal Data Cable was used only one extra channel will be connected.
 
 ![](http://i.imgur.com/jIpl3D7.png)
 
-* You can do they same with inventories.
+* Shown above you can also view all the items stored in connected inventories.
 
 ![](http://i.imgur.com/qnLq9zr.png)
 
