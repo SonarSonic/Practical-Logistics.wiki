@@ -8,6 +8,7 @@ Main
 
 Connectors
 - [Channelled Cable](https://github.com/SonarSonic/Practical-Logistics/wiki/Channelled-Cable)
+- [Channel Selector](https://github.com/SonarSonic/Practical-Logistics/wiki/Channel-Selector)
 - [Node](https://github.com/SonarSonic/Practical-Logistics/wiki/Node)
 - [Entity Node](https://github.com/SonarSonic/Practical-Logistics/wiki/Entity-Node)
 
