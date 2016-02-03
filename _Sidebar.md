@@ -7,6 +7,7 @@ Main
 - [Integration](https://github.com/SonarSonic/Practical-Logistics/wiki/Integration)
 
 Connectors
+- [Data Cable](https://github.com/SonarSonic/Practical-Logistics/wiki/Getting-Started#data-cable)
 - [Channelled Cable](https://github.com/SonarSonic/Practical-Logistics/wiki/Channelled-Cable)
 - [Channel Selector](https://github.com/SonarSonic/Practical-Logistics/wiki/Channel-Selector)
 - [Node](https://github.com/SonarSonic/Practical-Logistics/wiki/Node)
@@ -29,6 +30,8 @@ Displaying
 - [Info Creator](https://github.com/SonarSonic/Practical-Logistics/wiki/Info-Creator)
 
 Misc
+- [Sapphires](https://github.com/SonarSonic/Practical-Logistics/wiki/Getting-Started#sapphire)
+- [Forging Hammer](https://github.com/SonarSonic/Practical-Logistics/wiki/Getting-Started#forging-hammer)
 - [Item Router](https://github.com/SonarSonic/Practical-Logistics/wiki/Item-Router)
 - [Redstone Signaller](https://github.com/SonarSonic/Practical-Logistics/wiki/Redstone-Signaller)
 - [Clock](https://github.com/SonarSonic/Practical-Logistics/wiki/Clock)
