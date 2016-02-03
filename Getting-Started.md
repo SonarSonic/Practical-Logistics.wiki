@@ -21,8 +21,9 @@
 
 - You will be needing a plentiful supply of Data Cables as they are needed for connecting everything together.
 
-- Cables can only have one output at a time (e.g. one Node or one Entity Node) but they can connect to as many inputs as you wish.
+- Data Cables can only have one channel occupied at a time, this means they can only have one input at once, this will be the first connection to be chunk loaded.
 
+- For more advanced cabling check out the [Channelled Cable](https://github.com/SonarSonic/Practical-Logistics/wiki/Channelled-Cable) which can have unlimited channels.
 
 - 16 cables can be crafted from 6 Stone Plates and 3 Sapphire Dust.
 
