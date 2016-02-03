@@ -4,7 +4,7 @@
 
 - Used for reading Tanks/Machines current Fluid storage. It also works for Extra Cells Fluid Networks.
 
-- It reads data from Nodes which must be placed on the red side and the data is then sent via the blue Side.
+- A [Node](https://github.com/SonarSonic/Practical-Logistics/wiki/Node) is used as the input channel in the red side and the data is outputted via the blue sude,
 
 - It will group fluids together and then stores them in order of quantity stored.
 
@@ -12,6 +12,6 @@
 
 ![](http://i.imgur.com/T7TgrJf.png)
 
-- The Fluid Reader can be crafted by placing a 1 Info Reader and 1 Bucket in a crafting grid.
+- The Fluid Reader can be crafted by placing a 1 [Info Reader](https://github.com/SonarSonic/Practical-Logistics/wiki/Info-Reader) and 1 Bucket in a crafting grid.
 
 ![](http://i.imgur.com/9BJcdIG.png)
