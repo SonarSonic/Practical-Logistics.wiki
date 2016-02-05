@@ -1,6 +1,6 @@
 ![](http://i.imgur.com/fGShq6G.png)
 ###Usage
-* The Item Router is used for sorting items in your network. It has the ability to push and pull from multiple inventories at once, connected via Cables, or directly next to it, it also can be connected with Item Ducts or any other item cable. This means it also has the idea to sort items across dimensions, sending them to various locations as required.
+* The Item Router is used for sorting items in your network. It has the ability to push and pull from multiple inventories at once, connected via Cables, or directly next to it, it also can be connected with Item Ducts or any other item cable. This means it also has the ability to sort items across dimensions, sending them to various locations as required.
 
 * The Item Router is incredibly configurable as every side of the block can have a Blacklist and a Whitelist, these lists can have a practically unlimited number of Item Filters, each one can be custom configured to allow only very specific Blocks/Items to pass through. You can also have Ore Dictionary filters.
 
