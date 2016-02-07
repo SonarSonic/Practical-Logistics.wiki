@@ -8,7 +8,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 
 - Display Manager - layout the info stored on large display screens, potentially allowing Item extraction and insertion via the screen. 
 
-- Rendering of inventories onto screens, not just single items.
+- **Done:** Rendering of inventories onto screens, not just single items.
 
 - Logistic Signaller: More ways to interact with blocks other than just Redstone e.g. AE2 Autocrafting requests, Logistics Pipes requests etc.
 
@@ -20,7 +20,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 
 - Inventory Reader - Removal of the slot in the gui. Make readers universal Inventory connectors, so any screen can then display items / inventories as required without additional Readers.
 
-- Slot Reader (might be a different name, or just a mode on inventory reader) - ability to select a slot instead of a item.
+- **Done:** Slot Reader (Mode on inventory reader) - ability to select a slot instead of a item.
 
 - Item Readers - Analysing a single item, special mod specific traits e.g. Calculator Circuits, Agricraft Crops, stack size, enchants, item damage etc.
 
@@ -44,7 +44,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 
 - Projector - projecting info onto other blocks.
 
-- Clock - stopwatch, countdown, for automating.
+- **Done:** Clock - stopwatch, countdown, for automating.
 
 ###Mods to support:
 - **Done:** Buildcraft
