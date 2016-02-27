@@ -14,7 +14,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 
 - Ability to have multiple statements in the Redstone Signaller.
 
-- Channelled Cables combine the info they connect to. e.g. Monitor your entire power network, loads of inventories at once etc.
+- **Done:** Channelled Cables combine the info they connect to. e.g. Monitor your entire power network, loads of inventories at once etc.
 
 - 3D holographic displays.
 
@@ -50,6 +50,8 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - **Done:** Buildcraft
 
 - **Done:** Logistics Pipes.
+
+- **Done:** Big Reactors
 
 - Project Red.
 
