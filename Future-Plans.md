@@ -83,6 +83,8 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 
 - Railcraft
 
+- Solar Flux
+
 ###Coding Tasks
 - **Done:** Remove Update Data Methods.
 
