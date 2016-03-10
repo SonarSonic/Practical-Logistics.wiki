@@ -5,6 +5,7 @@ Main
 - [Advanced Setups](https://github.com/SonarSonic/Practical-Logistics/wiki/Advanced-Setups)
 - [Future Plans](https://github.com/SonarSonic/Practical-Logistics/wiki/Future-Plans)
 - [Integration](https://github.com/SonarSonic/Practical-Logistics/wiki/Integration)
+- [API Documentation](https://github.com/SonarSonic/Practical-Logistics/wiki/API-Documentation)
 
 Connectors
 - [Data Cable](https://github.com/SonarSonic/Practical-Logistics/wiki/Getting-Started#data-cable)
