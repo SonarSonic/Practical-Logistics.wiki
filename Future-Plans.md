@@ -2,7 +2,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 
 
 ###Things to add:
-- Create a final version of the API, so people may provide info for their own blocks.
+- **Done (SonarCore API also):** Create a final version of the API, so people may provide info for their own blocks.
 
 - Gigantic Screens with customisable display options. Potentially scroll bars and buttons.
 
@@ -30,7 +30,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 
 - **Done:** Fluid Readers - Support for Extra Cells also better way to show stored fluids in tanks.
 
-- Energy Reader - remove energy functionality from Info Reader, Energy Reader allowing you to convert power supplies, view live inputs/outputs view all of your power network etc.
+- **Partly Done:**  Energy Reader - remove energy functionality from Info Reader, Energy Reader allowing you to convert power supplies, view live inputs/outputs view all of your power network etc.
 
 - Aspect Reader - Specifically for Thaumcraft, not really sure about this one yet.
 
@@ -85,12 +85,14 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 
 - Solar Flux
 
+- Extra Utilities (tanks)
+
 ###Coding Tasks
 - **Done:** Remove Update Data Methods.
 
 - **Done:** Remove Waila Module, add multipart waila to SonarCore.
 
-- Simplify methods for getting FMP parts.
+- **Done:** Simplify methods for getting FMP parts.
 
 - **Done:** MineTweaker Support for Forging Hammer
 
