@@ -83,7 +83,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 
 - Railcraft
 
-- Solar Flux
+- **Done:** Solar Flux
 
 - Extra Utilities (tanks)
 
