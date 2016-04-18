@@ -18,7 +18,9 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 
 - 3D holographic displays.
 
-- Inventory Reader - Removal of the slot in the gui. Make readers universal Inventory connectors, so any screen can then display items / inventories as required without additional Readers.
+- Inventory Reader - Removal of the slot in the gui. Make readers universal Inventory connectors, so any screen can then display items / inventories as required without additional Readers. Add option to view multiple selected items. Crafting grid inside the GUI. 
+
+- Inventory Connectors - Ability to import and export from inventories
 
 - **Done:** Slot Reader (Mode on inventory reader) - ability to select a slot instead of a item.
 
