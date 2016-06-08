@@ -63,7 +63,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 
 - Gregtech
 
-- **Done:** Mekanism
+- **Majority Done:** Mekanism
 
 - Tinker's Construct
 
@@ -88,6 +88,18 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - **Done:** Solar Flux
 
 - Extra Utilities (tanks)
+
+- EzStorage
+
+- Immersive Engineering 
+
+- Magneticraft
+
+- Thermal Expansion
+
+- Industrial Craft 2 (Progress Bars)
+
+- Electricraft
 
 ###Coding Tasks
 - **Done:** Remove Update Data Methods.
