@@ -1,5 +1,22 @@
 Here is a detailing of everything left to do on the mod. When people suggest ideas/mods to me I will put them on this list.
 
+###1.9.4/1.10 Update
+- Ability to separate  cables from each other.
+- Multiple data types for each type.
+- Full multipart support, have nodes inside the same block as cables, for example.
+- Reader and writers. Have things which can do things to blocks depending on things. More advanced Redstone Signaller.
+- Buttons on screens.
+- Wireless Inventory viewing.
+- Own energy system? :O
+- Ability to have completely wireless networks. e.g. zero networks.
+- Ability to build a network inside of another block. Super compact.
+- Multiple bits of data on one screen.
+- Colour data depending on type
+- No more Data Modifier or Info Creater - These would be done in screens completely
+- Import/Export Fluids, Items, Energy from the network.
+- Readers give you the ability to select a Channel internally, no need for Channel Selector.
+- Buttons on Screens
+
 ###Mods to support:
 - **Done:** Buildcraft
 
