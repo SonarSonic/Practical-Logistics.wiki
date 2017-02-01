@@ -12,7 +12,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [ ] Ability to have completely wireless networks. e.g. zero networks.
 - [ ] Ability to build a network inside of another block. Super compact.
 - [X] Multiple bits of data on one screen.
-- [ ] Colour data depending on type
+- [X] Colour data depending on type
 - [X] No more Data Modifier or Info Creater - These would be done in screens completely
 - [ ] Import/Export Fluids, Items, Energy from the network.
 - [X] Readers give you the ability to select a Channel internally, no need for Channel Selector.
