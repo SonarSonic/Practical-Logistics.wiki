@@ -1,6 +1,6 @@
 Here is a detailing of everything left to do on the mod. When people suggest ideas/mods to me I will put them on this list.
 
-###1.9.4/1.10 Update
+###1.9.4/1.10 Update - Before Release
 - [ ] Guide Book
 - [X] Ability to separate cables from each other.
 - [X] Multiple data types for each type.
@@ -16,6 +16,14 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [X] No more Data Modifier or Info Creater - These would be done in screens completely
 - [ ] Import/Export Fluids, Items, Energy from the network.
 - [X] Readers give you the ability to select a Channel internally, no need for Channel Selector.
+- [ ] Ability to configure Channels with out getting Operator
+- [ ] JEI Search Bar Syncing
+- [ ] Wireless Access for everything
+
+###1.9.4/1.10 Update - After Release
+- [ ] Inventory Reader Range Mode
+- [ ] Inventory Reader Filter Mode
+- [ ] Format Display Screens more
 
 ###Mods to support:
 - **Done:** Buildcraft
