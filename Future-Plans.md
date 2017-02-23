@@ -5,7 +5,8 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [X] Ability to separate cables from each other.
 - [X] Multiple data types for each type.
 - [X] Full multipart support, have nodes inside the same block as cables, for example.
-- [ ] Reader and writers. Do stuff to blocks. More advanced Redstone Signaller.
+- [ ] Reader and writers. Do stuff to blocks. 
+- [X] More advanced Redstone Signaller.
 - [ ] Buttons on screens.
 - [ ] Wireless Inventory viewing.
 - [ ] Own energy system? :O
@@ -16,7 +17,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [X] No more Data Modifier or Info Creater - These would be done in screens completely
 - [ ] Import/Export Fluids, Items, Energy from the network.
 - [X] Readers give you the ability to select a Channel internally, no need for Channel Selector.
-- [ ] Ability to configure Channels with out getting Operator
+- [X] Ability to configure Channels with out getting Operator
 - [ ] JEI Search Bar Syncing
 - [ ] Wireless Access for everything
 
