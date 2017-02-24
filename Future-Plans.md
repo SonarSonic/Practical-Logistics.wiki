@@ -20,6 +20,8 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [X] Ability to configure Channels with out getting Operator
 - [ ] JEI Search Bar Syncing
 - [ ] Wireless Access for everything
+- [ ] Display Screens facing up and down.
+- [ ] Large Display Screens not forming correctly.
 
 ###1.9.4/1.10 Update - After Release
 - [ ] Inventory Reader Range Mode
