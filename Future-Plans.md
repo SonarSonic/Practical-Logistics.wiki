@@ -7,18 +7,15 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [X] Full multipart support, have nodes inside the same block as cables, for example.
 - [ ] Reader and writers. Do stuff to blocks. 
 - [X] More advanced Redstone Signaller.
-- [ ] Buttons on screens.
 - [ ] Wireless Inventory viewing.
 - [ ] Own energy system? :O
 - [ ] Ability to have completely wireless networks. e.g. zero networks.
-- [ ] Ability to build a network inside of another block. Super compact.
 - [X] Multiple bits of data on one screen.
 - [X] Colour data depending on type
 - [X] No more Data Modifier or Info Creater - These would be done in screens completely
 - [ ] Import/Export Fluids, Items, Energy from the network.
 - [X] Readers give you the ability to select a Channel internally, no need for Channel Selector.
 - [X] Ability to configure Channels with out getting Operator
-- [ ] JEI Search Bar Syncing
 - [ ] Wireless Access for everything
 - [ ] Display Screens facing up and down.
 - [ ] Large Display Screens not forming correctly.
@@ -27,6 +24,9 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [ ] Inventory Reader Range Mode
 - [ ] Inventory Reader Filter Mode
 - [ ] Format Display Screens more
+- [ ] Ability to build a network inside of another block. Super compact.
+- [ ] JEI Search Bar Syncing
+- [ ] Buttons on screens.
 
 ###Mods to support:
 - **Done:** Buildcraft
