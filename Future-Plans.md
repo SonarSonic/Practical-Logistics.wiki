@@ -1,7 +1,7 @@
 Here is a detailing of everything left to do on the mod. When people suggest ideas/mods to me I will put them on this list.
 
 ###1.9.4/1.10 Update - Before Release
-- [ ] Guide Book
+- [X] Guide Book
 - [X] Ability to separate cables from each other.
 - [X] Multiple data types for each type.
 - [X] Full multipart support, have nodes inside the same block as cables, for example.
