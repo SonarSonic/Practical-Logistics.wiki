@@ -15,12 +15,21 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [X] Multiple bits of data on one screen.
 - [X] Colour data depending on type
 - [X] No more Data Modifier or Info Creater - These would be done in screens completely
-- [ ] Import/Export Fluids, Items, Energy from the network.
+- [X] Import/Export Items
+- [ ] Import/Export Fluids
+- [ ] Import/Export Energy
+- [ ] Flux Network Compatibility
 - [X] Readers give you the ability to select a Channel internally, no need for Channel Selector.
 - [X] Ability to configure Channels with out getting Operator
 - [ ] Wireless Access for everything
 - [ ] Display Screens facing up and down.
 - [ ] Large Display Screens not forming correctly.
+- [ ] Logistics Router
+- [ ] Clock
+- [ ] Logistics Manager - Advanced block to configure actions.
+- [ ] Logistics Signaller
+- [ ] Holographic Display
+- [ ] Wireless Terminals
 
 ###1.9.4/1.10 Update - After Release
 - [ ] Inventory Reader Range Mode
