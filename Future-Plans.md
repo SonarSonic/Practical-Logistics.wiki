@@ -60,15 +60,15 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 
 ###Things to add:
 - **Done (SonarCore API also):** Create a final version of the API, so people may provide info for their own blocks.
-- Gigantic Screens with customisable display options. Potentially scroll bars and buttons.
-- Display Manager - layout the info stored on large display screens, potentially allowing Item extraction and insertion via the screen. 
+- **Done:** Gigantic Screens with customisable display options. Potentially scroll bars and buttons.
+- **Done:** Display Manager - layout the info stored on large display screens, potentially allowing Item extraction and insertion via the screen. 
 - **Done:** Rendering of inventories onto screens, not just single items.
 - Logistic Signaller: More ways to interact with blocks other than just Redstone e.g. AE2 Autocrafting requests, Logistics Pipes requests etc.
-- Ability to have multiple statements in the Redstone Signaller.
+- **Done:** Ability to have multiple statements in the Redstone Signaller.
 - **Done:** Channelled Cables combine the info they connect to. e.g. Monitor your entire power network, loads of inventories at once etc.
 - 3D holographic displays.
 - Inventory Reader - Removal of the slot in the gui. Make readers universal Inventory connectors, so any screen can then display items / inventories as required without additional Readers. Add option to view multiple selected items. Crafting grid inside the GUI. 
-- Inventory Connectors - Ability to import and export from inventories
+- **Done:** Inventory Connectors - Ability to import and export from inventories
 - **Done:** Slot Reader (Mode on inventory reader) - ability to select a slot instead of a item.
 - Item Readers - Analysing a single item, special mod specific traits e.g. Calculator Circuits, Agricraft Crops, stack size, enchants, item damage etc.
 - **Done:** Item routers - Maybe instead of the Reader but basically allows you to route items based on info about them. Allows you to create detailed filters then for each side select the filters you wish to apply, when broken filters will be saved. Sides will be colour coded based on if they have been configured or not. It handles them instantly as they are passed in.
