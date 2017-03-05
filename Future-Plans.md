@@ -30,6 +30,8 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [ ] Logistics Signaller
 - [ ] Holographic Display
 - [ ] Wireless Terminals
+- [ ] Energy Reader to convert energy types
+- [ ] Energy Reader to display combined energy
 
 ###1.9.4/1.10 Update - After Release
 - [ ] Inventory Reader Range Mode
