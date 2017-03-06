@@ -7,7 +7,6 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [X] Ability to separate cables from each other.
 - [X] Multiple data types for each type.
 - [X] Full multipart support, have nodes inside the same block as cables, for example.
-- [ ] Reader and writers. Do stuff to blocks. 
 - [X] More advanced Redstone Signaller.
 - [ ] Own energy system? :O
 - [ ] Ability to have completely wireless networks. e.g. zero networks.
@@ -35,6 +34,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [ ] JEI Search Bar Syncing
 - [ ] Buttons on screens.
 - [ ] Wireless Terminals
+- [ ] Reader and writers. Do stuff to blocks. 
 - [ ] Logistics Router (Same as Item Router in 1.7.10 but for fluids, items and energy)
 - [ ] Logistics Manager - Advanced block to configure actions.
 - [ ] Logistics Signaller
