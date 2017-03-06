@@ -25,6 +25,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [ ] Entity Node
 - [ ] Energy Reader to convert energy types
 - [ ] Energy Reader to display combined energy
+- [ ] Stop guide book reloading LANG
 
 ###1.9.4/1.10 Update - After Release
 - [ ] Inventory Reader Range Mode
