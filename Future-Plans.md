@@ -25,7 +25,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [X] Display Screens facing up and down.
 - [X] Large Display Screens not forming correctly.
 - [ ] Logistics Router
-- [ ] Clock
+- [X] Clock
 - [ ] Logistics Manager - Advanced block to configure actions.
 - [ ] Logistics Signaller
 - [X] Holographic Display
