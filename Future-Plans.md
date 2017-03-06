@@ -22,14 +22,15 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [X] Readers give you the ability to select a Channel internally, no need for Channel Selector.
 - [X] Ability to configure Channels with out getting Operator
 - [ ] Wireless Access for everything
-- [ ] Display Screens facing up and down.
-- [ ] Large Display Screens not forming correctly.
+- [X] Display Screens facing up and down.
+- [X] Large Display Screens not forming correctly.
 - [ ] Logistics Router
 - [ ] Clock
 - [ ] Logistics Manager - Advanced block to configure actions.
 - [ ] Logistics Signaller
-- [ ] Holographic Display
+- [X] Holographic Display
 - [ ] Wireless Terminals
+- [ ] Entity Node
 - [ ] Energy Reader to convert energy types
 - [ ] Energy Reader to display combined energy
 
