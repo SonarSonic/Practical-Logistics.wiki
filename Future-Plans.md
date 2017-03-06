@@ -2,7 +2,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 
 ###1.9.4/1.10 Update - Before Release
 - [X] Guide Book
-- [ ] Getting started page
+- [X] Getting started page
 - [ ] Allow all readers to provide four bits of info.
 - [X] Ability to separate cables from each other.
 - [X] Multiple data types for each type.
