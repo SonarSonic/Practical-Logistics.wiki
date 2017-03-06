@@ -9,7 +9,6 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [X] Full multipart support, have nodes inside the same block as cables, for example.
 - [ ] Reader and writers. Do stuff to blocks. 
 - [X] More advanced Redstone Signaller.
-- [ ] Wireless Inventory viewing.
 - [ ] Own energy system? :O
 - [ ] Ability to have completely wireless networks. e.g. zero networks.
 - [X] Multiple bits of data on one screen.
@@ -18,18 +17,12 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [X] Import/Export Items
 - [ ] Import/Export Fluids
 - [ ] Import/Export Energy
-- [ ] Flux Network Compatibility
 - [X] Readers give you the ability to select a Channel internally, no need for Channel Selector.
 - [X] Ability to configure Channels with out getting Operator
-- [ ] Wireless Access for everything
 - [X] Display Screens facing up and down.
 - [X] Large Display Screens not forming correctly.
-- [ ] Logistics Router
 - [X] Clock
-- [ ] Logistics Manager - Advanced block to configure actions.
-- [ ] Logistics Signaller
 - [X] Holographic Display
-- [ ] Wireless Terminals
 - [ ] Entity Node
 - [ ] Energy Reader to convert energy types
 - [ ] Energy Reader to display combined energy
@@ -41,6 +34,13 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [ ] Ability to build a network inside of another block. Super compact.
 - [ ] JEI Search Bar Syncing
 - [ ] Buttons on screens.
+- [ ] Wireless Terminals
+- [ ] Logistics Router (Same as Item Router in 1.7.10 but for fluids, items and energy)
+- [ ] Logistics Manager - Advanced block to configure actions.
+- [ ] Logistics Signaller
+- [ ] Wireless Access for everything
+- [ ] Wireless Inventory viewing.
+- [ ] Flux Network Compatibility
 
 ###Mods to support:
 - **Done:** Buildcraft
