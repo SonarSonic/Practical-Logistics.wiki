@@ -26,8 +26,8 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [X] Energy Reader to convert energy types
 - [X] Energy Reader to display combined energy
 - [ ] Stop guide book reloading LANG
-- [ ] Simple Logic Readers not syncing data - no Viewer List
-- [ ] Fix Display Connections (Picking the wrong connection when loading)
+- [X] Simple Logic Readers not syncing data - no Viewer List
+- [X] Fix Display Connections (Picking the wrong connection when loading)
 
 ###1.9.4/1.10 Update - After Release
 - [ ] Inventory Reader Range Mode
