@@ -14,7 +14,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [X] Colour data depending on type
 - [X] No more Data Modifier or Info Creater - These would be done in screens completely
 - [X] Import/Export Items
-- [ ] Import/Export Fluids
+- [X] Import/Export Fluids
 - [ ] Import/Export Energy
 - [X] Readers give you the ability to select a Channel internally, no need for Channel Selector.
 - [X] Ability to configure Channels with out getting Operator
