@@ -39,7 +39,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [ ] Info Reader has no divisions on server & updates all the time
 - [ ] Redstone Signaller and Display Screen don't show Reader Connections.
 - [ ] Transfer Node overpowered.
-
+- [ ] Energy List scaling overly small.
 
 ###1.9.4/1.10 Update - After Release
 - [ ] Inventory Reader Range Mode
