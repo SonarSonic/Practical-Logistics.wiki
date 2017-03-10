@@ -36,7 +36,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [ ] Separating cable connections with Operator doesn't remove them from lists.
 - [ ] Readers don't recheck screens on rotate
 - [ ] Wireless Storage Reader retexture
-- [ ] Info Reader has no divisions on server.
+- [ ] Info Reader has no divisions on server & updates all the time
 
 ###1.9.4/1.10 Update - After Release
 - [ ] Inventory Reader Range Mode
