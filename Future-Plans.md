@@ -28,6 +28,8 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [X] Stop guide book reloading LANG
 - [X] Simple Logic Readers not syncing data - no Viewer List
 - [X] Fix Display Connections (Picking the wrong connection when loading)
+- [ ] Inventory Reader Stack Mode
+- [ ] Fluid Reader Pos Mode
 
 ###1.9.4/1.10 Update - After Release
 - [ ] Inventory Reader Range Mode
