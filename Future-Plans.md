@@ -22,10 +22,10 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [X] Large Display Screens not forming correctly.
 - [X] Clock
 - [X] Holographic Display
-- [ ] Entity Node
+- [X] Entity Node
 - [X] Energy Reader to convert energy types
 - [X] Energy Reader to display combined energy
-- [ ] Stop guide book reloading LANG
+- [X] Stop guide book reloading LANG
 - [X] Simple Logic Readers not syncing data - no Viewer List
 - [X] Fix Display Connections (Picking the wrong connection when loading)
 
