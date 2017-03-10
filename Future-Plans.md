@@ -30,6 +30,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [X] Fix Display Connections (Picking the wrong connection when loading)
 - [ ] Inventory Reader Stack Mode
 - [ ] Fluid Reader Pos Mode
+- [ ] Fluid Reader Storage Mode - Suffix
 
 ###1.9.4/1.10 Update - After Release
 - [ ] Inventory Reader Range Mode
