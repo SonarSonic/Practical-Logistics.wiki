@@ -31,6 +31,11 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [ ] Inventory Reader Stack Mode
 - [ ] Fluid Reader Pos Mode
 - [ ] Fluid Reader Storage Mode - Suffix
+- [ ] Forging Hammer showing wrong stack
+- [ ] Forging Hammer Rope
+- [ ] Separating cable connections with Operator doesn't remove them from lists.
+- [ ] Readers don't recheck screens on rotate
+- [ ] Wireless Storage Reader retexture
 
 ###1.9.4/1.10 Update - After Release
 - [ ] Inventory Reader Range Mode
