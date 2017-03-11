@@ -38,11 +38,11 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [X] Wireless Storage Reader retexture
 - [X] Info Reader has no divisions on server & updates all the time
 - [X] Redstone Signaller and Display Screen don't show Reader Connections.
-- [ ] Transfer Node overpowered.
+- [X] Transfer Node overpowered.
 - [X] Energy List scaling overly small.
 - [X] Wireless Inventory reading/extracting/adding etc.
 - [ ] Operator Info Overlay Rendering Weirdly (Improved)
-- [ ] Etched Plate - Make items harder to obtain.
+- [X] Etched Plate - Make items harder to obtain.
 - [ ] Inventory Reader Inventories mode not updating.
 
 ###1.9.4/1.10 Update - After Release
