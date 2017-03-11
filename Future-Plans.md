@@ -28,7 +28,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [X] Stop guide book reloading LANG
 - [X] Simple Logic Readers not syncing data - no Viewer List
 - [X] Fix Display Connections (Picking the wrong connection when loading)
-- [ ] Inventory Reader Stack Mode
+- [X] Inventory Reader Stack Mode
 - [ ] Fluid Reader Pos Mode
 - [X] Fluid Reader Storage Mode - Suffix
 - [X] Forging Hammer showing wrong stack
@@ -39,7 +39,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [X] Info Reader has no divisions on server & updates all the time
 - [X] Redstone Signaller and Display Screen don't show Reader Connections.
 - [ ] Transfer Node overpowered.
-- [ ] Energy List scaling overly small.
+- [X] Energy List scaling overly small.
 - [X] Wireless Inventory viewing.
 - [ ] Operator Info Overlay Rendering Weirdly.
 
