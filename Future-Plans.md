@@ -42,6 +42,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [X] Energy List scaling overly small.
 - [X] Wireless Inventory viewing.
 - [ ] Operator Info Overlay Rendering Weirdly (Improved)
+- [ ] Etched Plate - Make items harder to obtain.
 
 ###1.9.4/1.10 Update - After Release
 - [ ] Inventory Reader Range Mode
