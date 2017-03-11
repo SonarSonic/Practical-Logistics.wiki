@@ -40,7 +40,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [X] Redstone Signaller and Display Screen don't show Reader Connections.
 - [ ] Transfer Node overpowered.
 - [X] Energy List scaling overly small.
-- [X] Wireless Inventory viewing.
+- [X] Wireless Inventory reading/extracting/adding etc.
 - [ ] Operator Info Overlay Rendering Weirdly (Improved)
 - [ ] Etched Plate - Make items harder to obtain.
 - [ ] Inventory Reader Inventories mode not updating.
@@ -52,7 +52,6 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [ ] Ability to build a network inside of another block. Super compact.
 - [ ] JEI Search Bar Syncing
 - [ ] Buttons on screens.
-- [ ] Wireless Terminals
 - [ ] Reader and writers. Do stuff to blocks. 
 - [ ] Logistics Router (Same as Item Router in 1.7.10 but for fluids, items and energy)
 - [ ] Logistics Manager - Advanced block to configure actions.
