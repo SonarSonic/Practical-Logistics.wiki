@@ -33,13 +33,14 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [X] Fluid Reader Storage Mode - Suffix
 - [ ] Forging Hammer showing wrong stack
 - [ ] Forging Hammer Rope
-- [ ] Separating cable connections with Operator doesn't remove them from lists.
+- [X] Separating cable connections with Operator doesn't remove them from lists.
 - [X] Readers don't recheck screens on rotate
-- [ ] Wireless Storage Reader retexture
+- [X] Wireless Storage Reader retexture
 - [X] Info Reader has no divisions on server & updates all the time
 - [X] Redstone Signaller and Display Screen don't show Reader Connections.
 - [ ] Transfer Node overpowered.
 - [ ] Energy List scaling overly small.
+- [X] Wireless Inventory viewing.
 
 ###1.9.4/1.10 Update - After Release
 - [ ] Inventory Reader Range Mode
@@ -54,7 +55,6 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [ ] Logistics Manager - Advanced block to configure actions.
 - [ ] Logistics Signaller
 - [ ] Wireless Access for everything
-- [ ] Wireless Inventory viewing.
 - [ ] Flux Network Compatibility
 
 ###Mods to support:
