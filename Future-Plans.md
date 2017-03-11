@@ -41,6 +41,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [ ] Transfer Node overpowered.
 - [ ] Energy List scaling overly small.
 - [X] Wireless Inventory viewing.
+- [ ] Operator Info Overlay Rendering Weirdly.
 
 ###1.9.4/1.10 Update - After Release
 - [ ] Inventory Reader Range Mode
