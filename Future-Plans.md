@@ -30,14 +30,14 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [X] Fix Display Connections (Picking the wrong connection when loading)
 - [ ] Inventory Reader Stack Mode
 - [ ] Fluid Reader Pos Mode
-- [ ] Fluid Reader Storage Mode - Suffix
+- [X] Fluid Reader Storage Mode - Suffix
 - [ ] Forging Hammer showing wrong stack
 - [ ] Forging Hammer Rope
 - [ ] Separating cable connections with Operator doesn't remove them from lists.
-- [ ] Readers don't recheck screens on rotate
+- [X] Readers don't recheck screens on rotate
 - [ ] Wireless Storage Reader retexture
-- [ ] Info Reader has no divisions on server & updates all the time
-- [ ] Redstone Signaller and Display Screen don't show Reader Connections.
+- [X] Info Reader has no divisions on server & updates all the time
+- [X] Redstone Signaller and Display Screen don't show Reader Connections.
 - [ ] Transfer Node overpowered.
 - [ ] Energy List scaling overly small.
 
