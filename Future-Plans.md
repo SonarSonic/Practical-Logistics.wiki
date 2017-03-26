@@ -43,8 +43,8 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [X] Wireless Inventory reading/extracting/adding etc.
 - [ ] Operator Info Overlay Rendering Weirdly (Improved)
 - [X] Etched Plate - Make items harder to obtain.
-- [ ] Inventory Reader Inventories mode not updating.
-- [ ] Items not rendering in Guide when playing in actual MC
+- [X] Inventory Reader Inventories mode not updating.
+- [X] Items not rendering in Guide when playing in actual MC
 
 ###1.9.4/1.10 Update - After Release
 - [ ] Inventory Reader Range Mode
