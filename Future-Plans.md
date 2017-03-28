@@ -48,7 +48,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 
 ###1.9.4/1.10 Update - After Release
 - [ ] Inventory Reader Range Mode
-- [ ] Inventory Reader Filter Mode
+- [X] Inventory Reader Filter Mode
 - [ ] Format Display Screens more
 - [ ] Ability to build a network inside of another block. Super compact.
 - [ ] JEI Search Bar Syncing
