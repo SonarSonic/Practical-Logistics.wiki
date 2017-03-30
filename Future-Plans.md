@@ -59,6 +59,8 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [ ] Logistics Signaller
 - [ ] Wireless Access for everything
 - [ ] Flux Network Compatibility
+- [ ] Round Robin
+- [ ] Keep one item
 
 ###Mods to support:
 - **Done:** Buildcraft
