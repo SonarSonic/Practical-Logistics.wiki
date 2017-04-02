@@ -63,6 +63,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [ ] Flux Network Compatibility
 - [ ] Round Robin
 - [ ] Keep one item
+- [ ] Don't have Registry Types or paths kept in the Info. This is specific.
 
 ###Extra Support
 - [ ] Spatial Cells
