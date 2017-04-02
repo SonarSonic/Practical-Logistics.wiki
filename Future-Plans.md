@@ -64,6 +64,11 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [ ] Round Robin
 - [ ] Keep one item
 
+###Extra Support
+- [ ] Spatial Cells
+- [ ] Runic Altar from botania
+- [ ] Show minecraft map on screen
+
 ###Mods to support:
 - **Done:** Buildcraft
 - **Done:** Logistics Pipes.
