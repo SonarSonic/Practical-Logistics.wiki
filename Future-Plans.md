@@ -47,6 +47,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [X] Items not rendering in Guide when playing in actual MC
 
 ###1.9.4/1.10 Update - After Release
+- [ ] Send Clear PACKET after all displays are destroyed!
 - [ ] Inventory Reader Range Mode
 - [X] Inventory Reader Filter Mode
 - [ ] Format Display Screens more
