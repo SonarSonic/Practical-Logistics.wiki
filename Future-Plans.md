@@ -47,11 +47,12 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [X] Items not rendering in Guide when playing in actual MC
 
 ###1.9.4/1.10 Update - After Release
-- [ ] BUG: UNJOINED SCREENS BECOME JOINED
-- [ ] Fix Local Providers not being added.
+- [ ] DOCUMENTATION
+- [X] BUG: UNJOINED SCREENS BECOME JOINED
+- [X] Fix Local Providers not being added.
 - [ ] Need to invalidate Listener List
 - [ ] Need to remove Entity Players on log out.
-- [ ] Why was the Data Emitter being added as a Monitor?
+- [X] Why was the Data Emitter being added as a Monitor?
 - [ ] Viewers Disappearing / Not being Updated!
 - [ ] Send Clear PACKET after all displays are destroyed!
 - [ ] Inventory Reader Range Mode
