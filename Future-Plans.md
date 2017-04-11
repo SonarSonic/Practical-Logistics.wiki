@@ -47,7 +47,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [X] Items not rendering in Guide when playing in actual MC
 
 ###1.9.4/1.10 Update - After Release
-- [ ] ADD REFRESH BUTTON FOR LARGE INVENTORIES.
+- [ ] ADD REFRESH BUTTON FOR LARGE INVENTORIES - MAYBE JUST ANY CLICK ON THE SCREEN?
 - [ ] DOCUMENTATION
 - [X] BUG: UNJOINED SCREENS BECOME JOINED
 - [X] Fix Local Providers not being added.
