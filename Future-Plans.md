@@ -47,6 +47,8 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [X] Items not rendering in Guide when playing in actual MC
 
 ###1.9.4/1.10 Update - After Release
+- [ ] Make Transfer Nodes work again by having a NetworkChannel which doesn't require a handler, or combine handlers into channels!
+- [ ] Make sure INetworkChannels can accept something before adding a connection
 - [ ] Let Arrays update CacheHandler.Entity_Nodes
 - [ ] Add Priorities to Transfer Nodes and Arrays.
 - [ ] Implement Data Cables being able to connect to full blocks which implements INetworkTile
