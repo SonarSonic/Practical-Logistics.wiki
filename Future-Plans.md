@@ -48,7 +48,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 
 ###1.9.4/1.10 Update - After Release
 - [X] Make Transfer Nodes work again by having a NetworkChannel which doesn't require a handler, or combine handlers into channels!
-- [ ] Add horizontal scroll bar.
+- [X] Add horizontal scroll bar.
 - [ ] Make sure INetworkChannels can accept something before adding a connection
 - [ ] Let Arrays update CacheHandler.Entity_Nodes
 - [ ] Add Priorities to Transfer Nodes and Arrays.
@@ -59,7 +59,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [X] BUG: UNJOINED SCREENS BECOME JOINED
 - [X] Fix Local Providers not being added.
 - [ ] Need to invalidate Listener List
-- [ ] Need to remove Entity Players on log out.
+- [X] Need to remove Entity Players on log out.
 - [X] Why was the Data Emitter being added as a Monitor?
 - [ ] Viewers Disappearing / Not being Updated!
 - [ ] Send Clear PACKET after all displays are destroyed!
@@ -78,7 +78,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [ ] Round Robin
 - [ ] Keep one item
 - [ ] Don't have Registry Types or paths kept in the Info. This is specific.
-- [ ] ADD ALL LOCALISATIONS
+- [X] ADD ALL LOCALISATIONS
 
 ###Extra Support
 - [ ] Spatial Cells
