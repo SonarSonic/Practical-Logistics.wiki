@@ -47,6 +47,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [X] Items not rendering in Guide when playing in actual MC
 
 ###1.9.4/1.10 Update - After Release
+- [ ] Draconic Storage
 - [X] Make Transfer Nodes work again by having a NetworkChannel which doesn't require a handler, or combine handlers into channels!
 - [X] Add horizontal scroll bar.
 - [ ] Make sure INetworkChannels can accept something before adding a connection
@@ -54,7 +55,7 @@ Here is a detailing of everything left to do on the mod. When people suggest ide
 - [ ] Add Priorities to Transfer Nodes and Arrays.
 - [ ] Implement Data Cables being able to connect to full blocks which implements INetworkTile
 - [ ] Remove click to refresh. Make this automatic when player starts to render and nothing is there.
-- [ ] ADD REFRESH BUTTON FOR LARGE INVENTORIES - MAYBE JUST ANY CLICK ON THE SCREEN?
+- [X] ADD REFRESH BUTTON FOR LARGE INVENTORIES - MAYBE JUST ANY CLICK ON THE SCREEN?
 - [ ] DOCUMENTATION
 - [X] BUG: UNJOINED SCREENS BECOME JOINED
 - [X] Fix Local Providers not being added.
